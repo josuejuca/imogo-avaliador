@@ -43,6 +43,7 @@ IMG_VARS = {
     "grafico_01": ("demo.png", Inches(3.5), Inches(1.5)),
     # exemplos:
     # "foto_01": ("foto.jpg", Inches(3), Inches(2.25)),
+    "foto_02": ("img/map/default.png", Inches(2.5), Inches(3.4)),
 }
 
 # -------- ALIASES (NOMES DIFERENTES ENTRE PPT E VARS) --------

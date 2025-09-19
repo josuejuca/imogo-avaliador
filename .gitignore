@@ -1,3 +1,5 @@
 templates/
 teste-em-pdf/
 tmp/
+.env
+venv/
